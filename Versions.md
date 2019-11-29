@@ -1,3 +1,8 @@
+<h1>
+v.0.x.0 : Only add<br>
+v.0.0.x : Only mod<br>
+v.1 : Final release
+</h1>
 <h2> v.0 </h2>
 Original Code
 
