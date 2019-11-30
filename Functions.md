@@ -1,4 +1,4 @@
-<h1>function.h V.0.7.0 </h1>
+<h1>function.h V.0.10.0 </h1>
 
 <h2>Title()</h2>
 Print Title 
@@ -57,3 +57,13 @@ Only accessible as a function.
 <h2>move_space()</h2>
 If input 'space' key, process it.
 
+<h2>Init_Game()</h2>
+Initialization part at game.
+<h2>Excute_Game()</h2>
+Excute part at game.
+<h2>Check_levelup_popup()</h2>
+Display level up and speed up when leveling up
+<h2>Game_Level_Up()</h2>
+Game Difficulty Control
+<h2>Cal_Score_Line()</h2> 
+Line down one line if the block is full
