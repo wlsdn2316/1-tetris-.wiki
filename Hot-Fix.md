@@ -1,4 +1,5 @@
 <h2>hotfix#0</h2>
+
     hot fix : Incorrect lines in the code.
 
     function.h
@@ -7,7 +8,6 @@
 
     ======HEAD
     >>>>>>add
-
     The above wrong code exists.
     Fix complete.
 
