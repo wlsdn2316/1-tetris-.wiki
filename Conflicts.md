@@ -59,3 +59,12 @@
 
     only add new function set_new_block().
     It is only setting a Block_Info struct.
+
+<h2>Conflict#5</h2>
+
+    Merge branch 'add'
+
+    <v.0.8.1 -> v.0.9.0>
+
+    Only Add functions Init_Game(), Excute_Game().
+    Conflict parts is fixed.
