@@ -143,3 +143,86 @@ Refactoring Files : init.h main.c function.h
 
     <init.h>
     enum KEYCODE : add 'BOTTOM_ROTATOIN = 100'
+
+<h2> v.0.5.1 </h2>
+    modified codes : EXISTING_BLOCK
+    <init.h>
+    enum BLOCK_STATUS : add 'EXISTING_BLOCK == 1'
+
+    <function.h>
+    check_crush() -> non_crush
+    if (blocks[b_type][b_rotation][i][j] == 1)
+    ->
+    if (blocks[b_type][b_rotation][i][j] == EXISTING_BLOCK)
+
+    modified codes : function name change
+
+    <main.c>
+    check_crush() ->non_crush() #29
+
+    only one function name change
+
+
+<h2> v.0.5.2 </h2>
+    modified codes : function name change
+
+    <main.c>
+    check_crush() ->non_crush() #29
+
+    only one function name change
+
+<h2> v.0.6.0 </h2>
+    Add function : set_map_main(),set_map_cpy(),get_map_main(),get_map_cpy()
+
+    set_map_main() : set main_org(map) status
+    set_map_cpy() : set main_cpy(map copy) status
+    get_map_main() : get main_org(map) status
+    get_map_cpy() : get main_cpy(map copy) status
+
+    Only define and declare.
+
+<h2> v.0.6.1 </h2>
+    modified codes : main_org -> set,get_map_main() , main_cpy -> set,get_map_cpy(), reset_main(), reset_main_cpy()
+
+    As add function set,get_map_main(), set,get_map_cpy(), changes as follow :
+    main_org -> set_map_main(), get_map_main()
+    main_cpy -> set_map_cpy(), get_map_cpy()
+
+    reset_main() : #192 set_map_cpy(map_info, i, j, 100) -> set_map_cpy(map_info, i, j, 999)
+    reset_main_cpy() : #214 set_map_cpy(map_info, i, j, 100) -> set_map_cpy(map_info, i, j, 999)
+
+    First map_copy must not match original status.
+
+
+<h2> v.0.7.0 </h2>
+    Add function : move_space()
+
+    move_space() : If input 'space' key, process it.
+
+    Only define and declare.
+
+
+<h2> v.0.7.1 </h2>
+
+    modified code : check_key()
+
+    check_key() : #369 , move_space().
+
+    Functionalized the codes.
+
+
+<h2> v.0.7.2 </h2>
+    modifided codes : change function name and modified comment
+    <modified>
+    check_line() : #7 #8 #13 #20
+    reset_main() -> Reset_main()
+    check_line() -> Check_line()
+
+    so on... clean code and comment modified
+
+<h2> v.0.7.3 </h2>
+    modifided codes : change function name and modified comment
+    <modified>
+    check_line() : #37
+    drop_main() -> Drop_main()
+
