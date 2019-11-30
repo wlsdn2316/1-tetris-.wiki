@@ -246,7 +246,40 @@ Refactoring Files : init.h main.c function.h
     check_line() : #37
     drop_main() -> Drop_main()
 
-<h2> v.0.7.3 </h2>
-<h2> v.0.7.3 </h2>
-<h2> v.0.7.3 </h2>
+<h2> v.0.8.0 </h2>
+
+    Add function : void Cal_score_line()
+    void Cal_score_line(): check ceiling line and down all lines one by one
+
+<h2> v.0.8.1 </h2>
+
+    modified codes : function names
+
+    All functions capitalize the first letter of the name.
+
+<h2> v.0.9.0 </h2>
+
+
+    Add functions : Init_Game(), Excute_Game()
+
+    Init_Game() : Initialization part at game.
+    Excute_Game() : Excute part at game.
+
+    Only define and declare
+
+<h2> v.0.9.1 </h2>
+
+    modified codes : main.c
+
+    As added the functions, it changed. //Init_Game() Excute_Game()
+
+<h2> v.0.10.0 </h2>
+
+    Refactoring check_level_up function
+
+    Check_levelup_popup #761 show level up and speed up popup
+    Game_Level_Up #749 change the game level
+
+    Everything looks good but need to work on the variables
+
 
