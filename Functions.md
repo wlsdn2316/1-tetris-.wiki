@@ -47,3 +47,13 @@ Initialize the variables of reset().
 Create the next block.
 <h2>Set_new_block()</h2>
 Setting the variables of new_block().
+
+<h2>Set_map_main(), Set_map_cpy(), Get_map_main(), Get_map_cpy()</h2>
+main_org : map // values are status.
+main_cpy : mpa copy // values are status.
+
+Only accessible as a function.
+
+<h2>move_space()</h2>
+If input 'space' key, process it.
+
