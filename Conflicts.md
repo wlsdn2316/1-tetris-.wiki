@@ -1,4 +1,4 @@
-<h2>Confilct#0</h2>
+<h2>Conflict#0</h2>
     Merge branch 'mod'
 
     Conflicts #0 : Accoring to init.h changes
@@ -11,7 +11,7 @@
     After made the code cleaner, all the global variables to the local variables made the function.h crash.
     Still we need to work on the function.h to change and work.
 
-<h2>Confilct#1</h2>
+<h2>Conflict#1</h2>
     Merge branch 'add'
 
     Conflicts #1 : new functions in function.h
